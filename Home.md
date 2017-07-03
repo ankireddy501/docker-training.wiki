@@ -24,3 +24,5 @@ web:
     - '/srv/gitlab/logs:/var/log/gitlab'
     - '/srv/gitlab/data:/var/opt/gitlab'
 ~~~
+copy the contents to file called docker-compose.yml
+docker-compose up
