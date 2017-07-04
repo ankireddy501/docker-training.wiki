@@ -30,3 +30,5 @@ docker-compose up
 run local registry 
 docker run -d -p 5000:5000 --restart always --name registry registry:2
 https://hub.docker.com/r/hyper/docker-registry-web/
+https://www.dontpanicblog.co.uk/2016/07/08/building-tagging-and-pushing-docker-images-with-maven/
+http://container-solutions.com/running-docker-in-jenkins-in-docker/ 
