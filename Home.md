@@ -47,6 +47,7 @@ DOCKER_TLS=auto
 SERVERKEY=/var/lib/boot2docker/server-key.pem
 SERVERCERT=/var/lib/boot2docker/server.pem
 for other falvours of operating system add a file called daemon.json in /etc/docker/daemon.json
+'
 ```json
 {
     "insecure-registries": ["192.168.99.100:5000"]
