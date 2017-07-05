@@ -21,6 +21,6 @@ services:
             - registry-srv1
         volumes:
             - /var/registry-web/data:/data
-```
+
     
     
