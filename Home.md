@@ -37,10 +37,8 @@ http://container-solutions.com/running-docker-in-jenkins-in-docker/
 in case you were using boot2docker image, edit the /var/lib/boot2docker/profile
 add --insecure-registry 192.168.99.100:5000 to EXTRA_ARGS
 `
-EXTRA_ARGS='
---label provider=virtualbox
-**--insecure-registry 192.168.99.100:5000**
-
+   EXTRA_ARGS='--label provider=virtualbox
+               --insecure-registry 192.168.99.100:5000'
    CACERT=/var/lib/boot2docker/ca.pem
    DOCKER_HOST='-H tcp://0.0.0.0:2376'
    DOCKER_STORAGE=aufs
