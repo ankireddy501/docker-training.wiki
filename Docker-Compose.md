@@ -27,6 +27,8 @@ services:
 * docker-compose stop   
 stop 2 containers together  
 * docker-compose rm    
-remove 2 containers together   
+remove 2 containers together
+* docker-compose rm --volumes
+removes 2 containers along with volumes
 
     
