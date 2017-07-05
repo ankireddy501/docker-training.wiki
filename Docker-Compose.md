@@ -23,10 +23,10 @@ services:
             - /var/registry-web/data:/data
 ~~~
 * docker-compose up -d      
-*    Starts 2 containers i.e docker registry and docker registry ui   
+**    Starts 2 containers i.e docker registry and docker registry ui   
 * docker-compose stop   
-*   stop 2 containers together  
+**   stop 2 containers together  
 * docker-compose rm    
-*   remove 2 containers together   
+**   remove 2 containers together   
 
     
