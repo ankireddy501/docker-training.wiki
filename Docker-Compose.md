@@ -21,7 +21,7 @@ services:
             - registry-srv1
         volumes:
             - /var/registry-web/data:/data
-
+~~~
 docker-compose up -d   
   Starts 2 containers i.e docker registry and docker registry ui
 docker-compose stop 
