@@ -40,14 +40,14 @@ add --insecure-registry 192.168.99.100:5000 to EXTRA_ARGS
 EXTRA_ARGS='
 --label provider=virtualbox
 **--insecure-registry 192.168.99.100:5000**
-'
-CACERT=/var/lib/boot2docker/ca.pem
-DOCKER_HOST='-H tcp://0.0.0.0:2376'
-DOCKER_STORAGE=aufs
-DOCKER_TLS=auto
-SERVERKEY=/var/lib/boot2docker/server-key.pem
-SERVERCERT=/var/lib/boot2docker/server.pem
-`
+
+   CACERT=/var/lib/boot2docker/ca.pem
+   DOCKER_HOST='-H tcp://0.0.0.0:2376'
+   DOCKER_STORAGE=aufs
+   DOCKER_TLS=auto
+   SERVERKEY=/var/lib/boot2docker/server-key.pem
+   SERVERCERT=/var/lib/boot2docker/server.pem
+
 for other falvours of operating system add a file called daemon.json in /etc/docker/daemon.json
 
 ```json
